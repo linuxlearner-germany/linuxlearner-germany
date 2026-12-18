@@ -9,7 +9,7 @@ I'm building a free tool to create full system images while Windows is running. 
 ## More projects
 
 - [Debian_Things](https://github.com/linuxlearner-germany/Debian_Things) · Scripts for routine Debian updates and cleanup.
-- [Local AI](https://github.com/linuxlearner-germany/Local-AI-stuff) · My self-hosted setup for chat and speech transcription.
+- [Local AI](https://www.tuxnode.de/pages/local-ai.html) · My self-hosted setup for chat and speech transcription.
 
 ## GitHub activity
 
