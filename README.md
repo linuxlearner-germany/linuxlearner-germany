@@ -15,15 +15,42 @@
 
 I run a small homelab in Munich. Most of my projects start with something I want to do on my own hardware, from keeping Debian servers up to date to transcribing audio without sending it to the cloud. I share the setups and the notes I wish I'd had on [Tuxnode](https://www.tuxnode.de).
 
-## 💾 WindowsBackup · Preview
+## Windows projects
 
-**A full Windows backup while you keep working.**
+<table>
+<tr>
+<td width="50%" valign="top">
 
-I'm building a free desktop app for creating system images. The goal is to take a consistent snapshot of a running Windows installation and save it to an external drive or a network share. It's still in development, so keep your existing backup routine in place.
+<img src="https://api.iconify.design/lucide/hard-drive-download.svg?color=%2338bdf8&width=52" width="46" alt="" />
 
-![repo-size](https://img.shields.io/github/repo-size/linuxlearner-germany/WindowsBackup?style=flat-square&color=38bdf8&labelColor=1a1b27) ![code-size](https://img.shields.io/github/languages/code-size/linuxlearner-germany/WindowsBackup?style=flat-square&color=38bdf8&labelColor=1a1b27) ![last-commit](https://img.shields.io/github/last-commit/linuxlearner-germany/WindowsBackup?style=flat-square&color=38bdf8&labelColor=1a1b27)
+### WindowsBackup
 
-[Explore WindowsBackup →](https://github.com/linuxlearner-germany/WindowsBackup)
+![Preview](https://img.shields.io/badge/PREVIEW-0c4a6e?style=flat-square) ![System imaging](https://img.shields.io/badge/System_imaging-075985?style=flat-square)
+
+**Back up Windows while you work.**
+
+I'm building a free desktop app that takes a snapshot of a running Windows system. The goal is to save a full image to an external drive or a network share.
+
+![Windows](https://img.shields.io/badge/Windows-38bdf8?style=flat-square) ![In development](https://img.shields.io/badge/In_development-2dd4bf?style=flat-square) ![Private repository](https://img.shields.io/badge/Private_repo-a78bfa?style=flat-square&labelColor=1a1b27)
+
+</td>
+<td width="50%" valign="top">
+
+<img src="https://api.iconify.design/lucide/sliders-horizontal.svg?color=%23a78bfa&width=52" width="46" alt="" />
+
+### WindowsDebloater
+
+![Preview](https://img.shields.io/badge/PREVIEW-4c1d95?style=flat-square) ![System cleanup](https://img.shields.io/badge/System_cleanup-5b21b6?style=flat-square)
+
+**See what changes before you apply them.**
+
+Pick a cleanup profile or select individual actions. Review the proposed changes, confirm what you want to apply, then close the app. No installation or background service required.
+
+![Windows 10 and 11](https://img.shields.io/badge/Windows_10_%26_11-38bdf8?style=flat-square&labelColor=1a1b27) ![Portable](https://img.shields.io/badge/Portable-2dd4bf?style=flat-square&labelColor=1a1b27) ![Private repository](https://img.shields.io/badge/Private_repo-a78bfa?style=flat-square&labelColor=1a1b27)
+
+</td>
+</tr>
+</table>
 
 ## From the homelab
 
