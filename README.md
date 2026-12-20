@@ -25,13 +25,17 @@ I run a small homelab in Munich. Most of my projects start with something I want
 
 ### WindowsBackup
 
-![Preview](https://img.shields.io/badge/PREVIEW-0c4a6e?style=flat-square) ![System imaging](https://img.shields.io/badge/System_imaging-075985?style=flat-square)
+![Coming soon](https://img.shields.io/badge/COMING_SOON-0c4a6e?style=flat-square) ![System imaging](https://img.shields.io/badge/System_imaging-075985?style=flat-square)
 
 **Back up Windows while you work.**
 
-I'm building a free desktop app that takes a snapshot of a running Windows system. The goal is to save a full image to an external drive or a network share.
+I'm building a free Windows app for full system images. The current build shows how your disks are partitioned and can back up individual files. Live system snapshots and recovery are still in development.
 
-![Windows](https://img.shields.io/badge/Windows-38bdf8?style=flat-square) ![In development](https://img.shields.io/badge/In_development-2dd4bf?style=flat-square) ![Private repository](https://img.shields.io/badge/Private_repo-a78bfa?style=flat-square&labelColor=1a1b27)
+<a href="assets/windowsbackup-preview.png"><img src="assets/windowsbackup-preview.png" width="100%" alt="WindowsBackup showing the partitions on two example drives" /></a>
+
+<sub>Partition view with sample data · Click to enlarge</sub>
+
+![Windows](https://img.shields.io/badge/Windows-38bdf8?style=flat-square) ![WPF](https://img.shields.io/badge/WPF-2dd4bf?style=flat-square) ![Private repository](https://img.shields.io/badge/Private_repo-a78bfa?style=flat-square&labelColor=1a1b27)
 
 </td>
 <td width="50%" valign="top">
