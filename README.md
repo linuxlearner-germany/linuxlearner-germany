@@ -44,11 +44,15 @@ I'm building a free Windows app for full system images. The current build shows 
 
 ### WindowsDebloater
 
-![Preview](https://img.shields.io/badge/PREVIEW-4c1d95?style=flat-square) ![System cleanup](https://img.shields.io/badge/System_cleanup-5b21b6?style=flat-square)
+![Coming soon](https://img.shields.io/badge/COMING_SOON-4c1d95?style=flat-square) ![System cleanup](https://img.shields.io/badge/System_cleanup-5b21b6?style=flat-square)
 
 **See what changes before you apply them.**
 
-Pick a cleanup profile or select individual actions. Review the proposed changes, confirm what you want to apply, then close the app. No installation or background service required.
+I'm building a portable app for cleaning up Windows. Pick a profile or choose individual changes, like showing file extensions or removing an app. Review the list before you confirm.
+
+<a href="assets/windowsdebloater-preview.jpg"><img src="assets/windowsdebloater-preview.jpg" width="100%" alt="WindowsDebloater showing the German profile picker with Gaming and Minimal presets" /></a>
+
+<sub>Cleanup profiles · Click to enlarge</sub>
 
 ![Windows 10 and 11](https://img.shields.io/badge/Windows_10_%26_11-38bdf8?style=flat-square&labelColor=1a1b27) ![Portable](https://img.shields.io/badge/Portable-2dd4bf?style=flat-square&labelColor=1a1b27) ![Private repository](https://img.shields.io/badge/Private_repo-a78bfa?style=flat-square&labelColor=1a1b27)
 
